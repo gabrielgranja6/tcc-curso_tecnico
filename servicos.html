@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços</title>
+    <link rel="stylesheet" href="styles/style.serviços.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Share+Tech&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="files/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <h1>Serviços</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="explicacao">
+            <h2>Clique no card com o tópico que deseja para visualizar a descrição.</h2>
+        </div>
+        <div class="grid-container">
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/lupa-icone.png" alt="Ícone Diagnóstico" class="icon" />
+                <p class="title">Diagnóstico</p>
+                <div class="descricao">Utilizamos equipamentos modernos para identificar rapidamente falhas mecânicas e eletrônicas, garantindo soluções precisas e eficientes. </div>
+            </div>
+
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/câmbio-icone.png" alt="Ícone Arrefecimento" class="icon" />
+                <p class="title">Câmbio</p>
+                <div class="descricao"> Realizamos manutenção preventiva e corretiva em câmbios manuais e automáticos, com mão de obra qualificada. </div>
+            </div>
+
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/roda-icon.png" alt="Ícone Arrefecimento" class="icon" />
+                <p class="title">Alinhamento e Balanceamento</p>
+                <div class="descricao"> Corrigimos a geometria da direção e equilibramos as rodas, proporcionando maior estabilidade, economia de combustível e menor desgaste dos pneus. </div>
+            </div>
+
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/eletrica-icone.png" alt="Ícone Arrefecimento" class="icon" />
+                <p class="title">Elétrica</p>
+                <div class="descricao"> Atuamos na verificação e reparo de sistemas elétricos, como alternador, bateria, faróis e painel, assegurando pleno funcionamento dos componentes. </div>
+            </div>
+
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/oleo-icone.png" alt="Ícone Arrefecimento" class="icon" />
+                <p class="title">Troca de Óleo</p>
+                <div class="descricao"> Serviço rápido e eficiente com lubrificantes de qualidade, garantindo a durabilidade do motor e o bom desempenho do veículo. </div>
+            </div>
+
+            <div class="card" onclick="toggleDescricao(this)">
+                <img src="/files/freios-icone.png" alt="Ícone Arrefecimento" class="icon" />
+                <p class="title">Freios</p>
+                <div class="descricao"> Inspeção e manutenção completa do sistema de freios, substituindo pastilhas, discos e fluido, para sua total segurança. </div>
+            </div>
+        </div>
+        <script>
+            const cards = document.querySelectorAll('.card');
+
+            cards.forEach(card => {
+                card.addEventListener('click', () => {
+                    if (card.classList.contains('ativo')) {
+                        card.classList.remove('ativo');
+                    } else {
+                        cards.forEach(c => c.classList.remove('ativo'));
+                        card.classList.add('ativo');
+                    }
+                });
+            });
+        </script>
+    </main>
+    <footer>
+        <p>&copy; Desenvolvido por Gabriel e Bernardo</p>
+    </footer>
+</body>
+
+</html>

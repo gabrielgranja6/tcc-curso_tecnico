@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Alumni Sans SC", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400px;
+    font-style: normal;
+    font-size: 25px;
+    min-height: 100vh;
+    background-color: white;
+    color: black ;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+    url('/files/interior.png');
+    background-size: cover;
+    background-position: 50%;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background: #444;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0 1em;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 80px;
+    text-align: center;
+    font-family: "Alumni Sans SC", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    bottom: 0;
+    width: 100%;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+        "imagem1 texto1"
+        "texto2 imagem2";
+    color: black;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: "Alumni Sans SC", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 30px;
+    min-height: 100hv;
+}
+
+.imagem1 {
+    grid-area: imagem1;
+}
+
+.texto1 {
+    grid-area: texto1;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.imagem2 {
+    grid-area: imagem2;
+}
+
+.texto2 {
+    grid-area: texto2;
+    padding-top: 5px;
+    padding-right: 20px;
+    padding-bottom: 40px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+img:hover {
+  transform: scale(1.2);
+}
+
+.organiza {
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo-index {
+    flex: 1;
+}
